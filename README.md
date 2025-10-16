@@ -1,2 +1,3 @@
 # Java-Space-Shooter-Game
 A 2D space shooter game built using Java Swing. Control a triangular spaceship, dodge descending enemies, and shoot them to earn pointsPlayer health, score, and level are displayed, and the game ends when all lives are lost. Controls include arrow keys for movement, spacebar to fire, and R to restart.Its a Java Swing game showcasing.
+The game features animated stars as a moving background, explosions on enemy hits, dynamic difficulty with increasing enemy speed, and simple particle effects. This single-file Java Swing project demonstrates animation, keyboard input handling, collision detection, and real-time game mechanics, making it perfect for learning interactive Java programming.
